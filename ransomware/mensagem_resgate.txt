@@ -1,0 +1,3 @@
+SIMULACAO EDUCATIVA
+Os arquivos desta pasta foram criptografados para demonstracao.
+Execute descriptografar.py para restaurar os arquivos usando chave.key.
