@@ -1,59 +1,51 @@
-# Projeto de Cybersegurança: Ransomware e Keylogger Simulados
+# Projeto de Cybersegurança
 
-## Objetivo
-Este projeto apresenta demonstrações educativas de dois tipos de ameaça: ransomware e keylogger. Os testes são feitos localmente, com arquivos fictícios e entradas digitadas voluntariamente no próprio programa.
+## Sobre o projeto
 
-## Requisitos
-- Python 3 instalado.
-- Biblioteca `cryptography` para o exemplo de ransomware.
+Este projeto foi desenvolvido como parte de uma atividade do curso de Cybersegurança. O objetivo foi conhecer melhor o funcionamento de duas ameaças digitais: Ransomware e Keylogger, utilizando Python para realizar algumas simulações.
 
-Instale a dependência com:
+Os testes foram realizados em um ambiente controlado, utilizando arquivos fictícios.
 
-```bash
-python -m pip install -r requirements.txt
-```
+## 1. Ransomware
 
-## 1. Ransomware simulado
+O ransomware é um tipo de malware que criptografa arquivos e impede que o usuário tenha acesso aos seus dados.
 
-Entre na pasta `ransomware` e execute:
+Neste projeto, fiz uma simulação utilizando Python. Primeiro, criei alguns arquivos de teste. Depois, desenvolvi scripts para criptografar e descriptografar esses arquivos.
 
-```bash
-python criar_arquivos.py
-python criptografar.py
-python descriptografar.py
-```
+Também foi criada uma mensagem fictícia de resgate para representar o funcionamento desse tipo de ameaça.
 
-O primeiro script cria arquivos fictícios na pasta `ransomware/arquivos_teste`. O segundo gera uma chave local e criptografa somente os arquivos dessa pasta, criando arquivos com a extensão `.locked`. O terceiro usa a mesma chave para recuperar os arquivos.
+**Arquivos utilizados:**
+- `criar_arquivos.py`
+- `criptografar.py`
+- `descriptografar.py`
+- `mensagem_resgate.txt`
 
-**Atenção:** a chave `chave.key` é necessária para descriptografar. Não a apague antes de concluir o teste. O programa foi limitado à pasta de testes e não percorre outras pastas do computador.
+## 2. Keylogger
 
-## 2. Keylogger simulado
+O keylogger é um programa que registra o que uma pessoa digita no teclado. Esse tipo de ameaça pode ser utilizado para obter informações pessoais, senhas e outros dados.
 
-Entre na pasta `keylogger` e execute:
+Para demonstrar seu funcionamento, desenvolvi um simulador em Python que registra os textos digitados dentro do próprio programa e salva as informações em um arquivo `.txt`.
 
-```bash
-python simulador.py
-```
+A simulação não captura teclas de outros programas e não funciona de forma oculta.
 
-Digite algumas frases no próprio terminal. O programa registra as entradas voluntariamente fornecidas em `registro_teclas.txt`. Para encerrar, digite `sair`.
+## 3. Medidas de proteção
 
-Esta é uma simulação didática: não captura teclas de outros aplicativos, não fica oculto e não envia informações por e-mail.
+Algumas medidas importantes para evitar esse tipo de ameaça são:
 
-## 3. Medidas de prevenção e defesa
+- Manter o antivírus atualizado.
+- Utilizar firewall.
+- Não abrir arquivos ou links suspeitos.
+- Manter o sistema operacional atualizado.
+- Fazer backups dos arquivos importantes.
+- Evitar instalar programas de fontes desconhecidas.
+- Utilizar senhas fortes e autenticação em duas etapas.
 
-- **Antivírus/EDR:** ajudam a identificar arquivos e comportamentos suspeitos.
-- **Firewall:** controla conexões de rede e reduz comunicações não autorizadas.
-- **Atualizações:** corrigem vulnerabilidades exploradas por atacantes.
-- **Backups:** cópias de segurança offline ou protegidas ajudam na recuperação após ransomware.
-- **Sandbox:** permite analisar arquivos suspeitos em um ambiente isolado.
-- **Conscientização:** desconfiar de anexos, links inesperados e pedidos urgentes de credenciais.
-- **Menor privilégio:** utilizar contas sem privilégios administrativos no dia a dia.
-- **Autenticação multifator:** dificulta o uso indevido de senhas roubadas.
+Também é importante utilizar ambientes isolados para analisar arquivos suspeitos.
 
-## Conclusão
+## 4. Conclusão
 
-Com esta atividade, compreendi que o ransomware tenta impedir o acesso aos dados por meio da criptografia, enquanto o keylogger busca registrar informações digitadas. Também observei que medidas como backups, atualizações, antivírus, firewall e cuidado ao abrir arquivos são importantes para reduzir os riscos.
+Com essa atividade, consegui entender melhor como funcionam o ransomware e o keylogger, além de colocar em prática alguns conceitos utilizando Python.
 
-## Limites do experimento
+Também percebi a importância de manter os dispositivos protegidos e ter cuidado com arquivos, links e programas desconhecidos.
 
-Os scripts foram preparados exclusivamente para demonstração local. Não há persistência, execução automática, ocultação, captura global de teclado ou transmissão de dados.
+Foi uma atividade interessante para conhecer melhor algumas ameaças digitais e entender como podemos nos proteger delas.
